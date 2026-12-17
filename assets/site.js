@@ -43,3 +43,8 @@
     if (ev.key === "ArrowRight") step(1);
   });
 })();
+
+// Play one reel at a time
+document.addEventListener("play", (ev) => {
+  document.querySelectorAll("video").forEach((v) => { if (v !== ev.target) v.pause(); });
+}, true);

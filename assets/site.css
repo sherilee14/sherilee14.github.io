@@ -225,3 +225,14 @@ p { margin: 0 0 1em; }
   .header-inner { flex-wrap: wrap; padding: 10px 0; gap: 6px 16px; }
   .project { padding: 40px 0; }
 }
+
+/* Vertical social videos (reels) */
+.reels { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 18px; }
+.reel { flex: 0 1 280px; margin: 0; }
+.reels[data-count="1"] .reel { flex-basis: 320px; }
+.reel-frame { background: var(--paper); padding: 10px; box-shadow: var(--shadow); }
+.reel video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--ink); object-fit: cover; }
+.reel figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; font-size: 14px; }
+.reel-title { font-weight: 500; margin-right: 2px; }
+.reel-tags { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 600px) { .reel { flex: 1 1 100%; } .reels[data-count="1"] .reel { flex-basis: 100%; } }
