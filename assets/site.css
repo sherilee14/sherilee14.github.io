@@ -236,3 +236,8 @@ p { margin: 0 0 1em; }
 .reel-title { font-weight: 500; margin-right: 2px; }
 .reel-tags { display: inline-flex; flex-wrap: wrap; gap: 6px; }
 @media (max-width: 600px) { .reel { flex: 1 1 100%; } .reels[data-count="1"] .reel { flex-basis: 100%; } }
+
+/* Four portrait pages in a row (books) */
+.gallery[data-cols="4"] { columns: 2; }
+.gallery[data-cols="4"] .mat img { outline: 1px solid var(--line); }
+@media (min-width: 900px) { .gallery[data-cols="4"] { columns: 4; } }
